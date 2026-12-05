@@ -1,0 +1,50 @@
+# ---------- Tuple ----------
+t = (10, 20, 30, 20, 40)
+
+print("--- Tuple Operations ---")
+print("Tuple          :", t)
+print("Length         :", len(t))
+print("First element  :", t[0])
+print("Last element   :", t[-1])
+print("Slicing [1:4]  :", t[1:4])
+print("Count of 20    :", t.count(20))
+print("Index of 30    :", t.index(30))
+print("Concatenation  :", t + (50, 60))
+
+print("Iteration      :", end=" ")
+for item in t:
+    print(item, end=" ")
+print()
+
+# Tuples are immutable
+try:
+    t[0] = 100
+except TypeError as e:
+    print("Error          :", e)
+
+# ---------- Set ----------
+s = {10, 20, 30, 40}
+
+print("\n--- Set Operations ---")
+print("Set            :", s)
+
+s.add(50)
+print("After add      :", s)
+
+s.remove(20)
+print("After remove   :", s)
+
+s.discard(99)   # no error even if element is not present
+print("After discard  :", s)
+
+print("Length         :", len(s))
+print("Remove duplicates:", set([1, 2, 2, 3, 3]))
+
+# Set mathematical operations
+s2 = {30, 40, 60, 70}
+print("\n--- Set Mathematical Operations ---")
+print("Set 1          :", s)
+print("Set 2          :", s2)
+print("Union          :", s | s2)
+print("Intersection   :", s & s2)
+print("Difference     :", s - s2)
